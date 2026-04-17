@@ -8,7 +8,7 @@ const Navbar = ({ isDarkMode, toggleTheme }) => {
   return (
     <nav className="navbar">
       <div className="nav-content">
-        <div className="logo">Dev<span>.Elias</span></div>
+        <div className="logo">Dev<span>.Demes R Machado</span></div>
         
         <ul className={`nav-links ${isOpen ? 'active' : ''}`}>
           <li><a href="#sobre" onClick={toggleMenu}>Sobre</a></li>
